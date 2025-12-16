@@ -9,7 +9,7 @@ const app = express()
 const PORT = process.env.PORT || 4000
 
 // Middlewares
-app.use(
+/* app.use(
   cors({
     origin: [
       "http://localhost:3000",
@@ -19,7 +19,8 @@ app.use(
     methods: ["GET", "POST", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
-)
+) */
+app.use(cors())
 app.use(express.json())
 
 // Endpoint de prueba
